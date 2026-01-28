@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AT Ristorante – Custom Dish Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <h1>AT Ristorante</h1>
+  <div class="switch">
+    <button id="vegBtn" class="active">🟢 VEG</button>
+    <button id="nonVegBtn">🔴 NON-VEG</button>
+  </div>
+</header>
+
+<main class="layout">
+
+  <!-- LEFT : PAGE SYSTEM -->
+  <section class="pages">
+
+    <div class="page veg-page active-page" id="vegPage">
+      <h2>VEG INGREDIENTS</h2>
+      <div class="card-grid" id="vegGrid"></div>
+    </div>
+
+    <div class="page nonveg-page" id="nonVegPage">
+      <h2>NON-VEG INGREDIENTS</h2>
+      <div class="card-grid" id="nonVegGrid"></div>
+    </div>
+
+  </section>
+
+  <!-- RIGHT : DISH STUDIO -->
+  <aside class="studio">
+    <h2>🍳 Dish Studio</h2>
+
+    <div class="studio-block">
+      <h3>Base</h3>
+      <div id="baseList" class="studio-list"></div>
+    </div>
+
+    <div class="studio-block">
+      <h3>Veg Side</h3>
+      <div id="vegList" class="studio-list"></div>
+    </div>
+
+    <div class="studio-block">
+      <h3>Non-Veg Side</h3>
+      <div id="nonVegList" class="studio-list"></div>
+    </div>
+
+    <div class="total">
+      Total: ₹<span id="totalPrice">0</span>
+    </div>
+
+    <button class="order-btn">Place Order</button>
+  </aside>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 AT Ristorante · Custom Dish Studio · Designed for premium experience</p>
+</footer>
+
+<!-- ORDER MODAL -->
+<div class="order-modal" id="orderModal">
+  <div class="order-box">
+    <h2>🍽 Order Status</h2>
+    <div id="orderSummary"></div>
+    <p id="orderStatus">Order received...</p>
+    <div class="loader"></div>
+    <button id="closeOrderBtn" style="display:none;">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
